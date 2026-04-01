@@ -1,0 +1,63 @@
+{
+  "lastModified": "2026-03-16T23:33:00Z",
+  "channels": [
+    {
+      "id": "default_gurbani",
+      "name": "Gurbani Kirtan 24x7 Live",
+      "streamUrl": [
+        "https://gurbanikirtan.radioca.st/start.mp3live.mp3"
+      ]
+    },
+    {
+      "id": "radio_harmandar",
+      "name": "Harmandir Sahib - Live",
+      "streamUrl": [
+        "https://live.sgpc.net:8443/;%20nocache=GENERATEDYNAMIC",
+        "https://sgpc.net:8443/sgpc-live"
+      ]
+    },
+    {
+      "id": "dnsca",
+      "name": "Dukh Nivaran Sahib, Surrey",
+      "streamUrl": [
+        "http://162.244.80.52:5294/stream"
+      ]
+    },
+    {
+      "id": "dnsldh",
+      "name": "Dukh Niwaran Sahib, Ludhiana - Live",
+      "streamUrl": [
+        "http://akalmultimedia.net:8000/GDNSLDH"
+      ]
+    },
+    {
+      "id": "sn1",
+      "name": "Sikh Kirtan Radio",
+      "streamUrl": [
+        "https://free.rcast.net/1004273"
+      ]
+    },
+    {
+      "id": "hazursahib",
+      "name": "Takhat Hazur Sahib - Live",
+      "streamUrl": [
+        "https://radio.sikhnet.com/proxy/channel7/live"
+      ]
+    },
+    {
+      "id":  "sisganj",
+      "name": "Sisganj Sahib, Delhi - Live",
+      "streamUrl": [
+        "https://radio.sikhnet.com/proxy/gsisganjsahib/live"
+      ]
+    },
+    {
+      "id":  "brahmbunga",
+      "name": "Brahm Bunga Sahib, Dodra Live",
+      "streamUrl": [
+        "https://s8.voscast.com:8475/stream"
+      ]
+    }
+
+  ]
+}
