@@ -57,6 +57,13 @@
       "streamUrl": [
         "https://s8.voscast.com:8475/stream"
       ]
+    },
+    {
+      "id":  "nb1",
+      "name": "NB Gurbani Radio 2",
+      "streamUrl": [
+        "https://zeno.fm/radio/gurbani-radioyxdur4ksgtzuv/"
+      ]
     }
 
   ]
