@@ -1,5 +1,5 @@
 {
-  "lastModified": "2026-04-01T16:37:00Z",
+  "lastModified": "2026-04-12T14:00:00Z",
   "channels": [
     {
       "id": "default_gurbani",
@@ -51,7 +51,7 @@
         "https://radio.sikhnet.com/proxy/gsisganjsahib/live"
       ]
     },
-      {
+    {
       "id": "sn1",
       "name": "Sikh Kirtan Radio",
       "streamUrl": [
