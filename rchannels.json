@@ -1,5 +1,5 @@
 {
-  "lastModified": "2026-03-16T23:33:00Z",
+  "lastModified": "2026-04-01T16:37:00Z",
   "channels": [
     {
       "id": "default_gurbani",
@@ -14,6 +14,13 @@
       "streamUrl": [
         "https://live.sgpc.net:8443/;%20nocache=GENERATEDYNAMIC",
         "https://sgpc.net:8443/sgpc-live"
+      ]
+    },
+     {
+      "id": "banglasahib",
+      "name": "Bangla Sahib, Delhi",
+      "streamUrl": [
+        "https://radio.sikhnet.com/proxy/gbanglasahib/live"
       ]
     },
     {
@@ -31,13 +38,6 @@
       ]
     },
     {
-      "id": "sn1",
-      "name": "Sikh Kirtan Radio",
-      "streamUrl": [
-        "https://free.rcast.net/1004273"
-      ]
-    },
-    {
       "id": "hazursahib",
       "name": "Takhat Hazur Sahib - Live",
       "streamUrl": [
@@ -51,6 +51,13 @@
         "https://radio.sikhnet.com/proxy/gsisganjsahib/live"
       ]
     },
+      {
+      "id": "sn1",
+      "name": "Sikh Kirtan Radio",
+      "streamUrl": [
+        "https://free.rcast.net/1004273"
+      ]
+    },
     {
       "id":  "brahmbunga",
       "name": "Brahm Bunga Sahib, Dodra Live",
@@ -62,7 +69,7 @@
       "id":  "nb1",
       "name": "NB Gurbani Radio 2",
       "streamUrl": [
-        "https://zeno.fm/radio/gurbani-radioyxdur4ksgtzuv/"
+        "https://stream-147.zeno.fm/geztr4ksgtzuv"
       ]
     }
 
